@@ -1,7 +1,7 @@
 class Cuet < Formula
   desc "CLI for managing infrastructure deployment using the cuet framework"
   homepage "https://github.com/medulla-sh/cuet"
-  version "0.10.1"
+  version "0.10.2"
 
   depends_on "cue" => :recommended
   depends_on "opentofu" => :recommended
@@ -9,21 +9,21 @@ class Cuet < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.10.1/cuet-0.10.1-aarch64-apple-darwin.tar.gz"
-      sha256 "836447a524e5080b0a5dbce4c7058c67ab9d8ef792c0d6a5902520177f017937"
+      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.10.2/cuet-0.10.2-aarch64-apple-darwin.tar.gz"
+      sha256 "a52d5d5437c3e3ddd01467eff140d8191e6af7d0939f9a141b3c51afad2b84e3"
     else
-      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.10.1/cuet-0.10.1-x86_64-apple-darwin.tar.gz"
-      sha256 "7924d7f1e5bc82d40f79ba23da4f147e5e05d0257cdb2294d6f1d5e7e965fc14"
+      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.10.2/cuet-0.10.2-x86_64-apple-darwin.tar.gz"
+      sha256 "0d59b898a55c7ad8e9d6f8ff8ef54b67ad24508028e20be306dada7723726d3e"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.10.1/cuet-0.10.1-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d92e315e339363cfd7c368ca7f4278eb084ad46ad2ef5eda00c09d55743565bd"
+      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.10.2/cuet-0.10.2-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "d76249806255c9c33f0d523fc1fd9342303c641f33653c046f4d1a5e7b9fda20"
     else
-      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.10.1/cuet-0.10.1-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "32be183bf852e6d050d759c27a4167664e15621acdfe4baaeab63b00d43f5764"
+      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.10.2/cuet-0.10.2-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "1b736cbb736f51d19c547e6449ca56b9e461da4acd7568b5ec29923b6310dcb7"
     end
   end
 
