@@ -1,7 +1,7 @@
 class Cuet < Formula
   desc "CLI for managing infrastructure deployment using the cuet framework"
   homepage "https://github.com/medulla-sh/cuet"
-  version "0.10.2"
+  version "0.10.3"
 
   depends_on "cue" => :recommended
   depends_on "opentofu" => :recommended
@@ -9,21 +9,21 @@ class Cuet < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.10.2/cuet-0.10.2-aarch64-apple-darwin.tar.gz"
-      sha256 "a52d5d5437c3e3ddd01467eff140d8191e6af7d0939f9a141b3c51afad2b84e3"
+      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.10.3/cuet-0.10.3-aarch64-apple-darwin.tar.gz"
+      sha256 "8e25a88ef6aabeb62d88caeb5644960bf2ddda64fdaa5ab103f37ce19f6c39c6"
     else
-      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.10.2/cuet-0.10.2-x86_64-apple-darwin.tar.gz"
-      sha256 "0d59b898a55c7ad8e9d6f8ff8ef54b67ad24508028e20be306dada7723726d3e"
+      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.10.3/cuet-0.10.3-x86_64-apple-darwin.tar.gz"
+      sha256 "e09424ee617fb54055f77ed76626d4942899cfb1fa00d18ad3f4073e5dc8145e"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.10.2/cuet-0.10.2-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d76249806255c9c33f0d523fc1fd9342303c641f33653c046f4d1a5e7b9fda20"
+      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.10.3/cuet-0.10.3-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0d22899a07560c416596b6ada5fc7fcd4aca9137b3d65b1f861710e6b161f5ec"
     else
-      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.10.2/cuet-0.10.2-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "1b736cbb736f51d19c547e6449ca56b9e461da4acd7568b5ec29923b6310dcb7"
+      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.10.3/cuet-0.10.3-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "b42dca5c6d89737ebaa677fc0716d00cdf7a08c035d910e03b715b573f0453f3"
     end
   end
 
