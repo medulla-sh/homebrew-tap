@@ -1,7 +1,7 @@
 class Cuet < Formula
   desc "CLI for managing infrastructure deployment using the cuet framework"
   homepage "https://github.com/medulla-sh/cuet"
-  version "0.10.3"
+  version "0.11.0"
 
   depends_on "cue" => :recommended
   depends_on "opentofu" => :recommended
@@ -9,21 +9,21 @@ class Cuet < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.10.3/cuet-0.10.3-aarch64-apple-darwin.tar.gz"
-      sha256 "8e25a88ef6aabeb62d88caeb5644960bf2ddda64fdaa5ab103f37ce19f6c39c6"
+      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.11.0/cuet-0.11.0-aarch64-apple-darwin.tar.gz"
+      sha256 "3bc78f3b5d7fce724a8212457ab1da49d03376f9cef13200adffa83481bc2f26"
     else
-      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.10.3/cuet-0.10.3-x86_64-apple-darwin.tar.gz"
-      sha256 "e09424ee617fb54055f77ed76626d4942899cfb1fa00d18ad3f4073e5dc8145e"
+      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.11.0/cuet-0.11.0-x86_64-apple-darwin.tar.gz"
+      sha256 "2526bb503ddcf26c435a40f5d89c053bf2a8af1a150d0783b7d06794cfb75c87"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.10.3/cuet-0.10.3-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "0d22899a07560c416596b6ada5fc7fcd4aca9137b3d65b1f861710e6b161f5ec"
+      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.11.0/cuet-0.11.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "1975531906e226a0368695233c0f5060d94a6c194f0861d07bd98c56794ba428"
     else
-      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.10.3/cuet-0.10.3-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "b42dca5c6d89737ebaa677fc0716d00cdf7a08c035d910e03b715b573f0453f3"
+      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.11.0/cuet-0.11.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ddc2dd76f7a19a7ac5c70c70b3de82c20c8a1be3a44c32a733c257463e2a86a8"
     end
   end
 
