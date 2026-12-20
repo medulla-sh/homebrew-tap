@@ -1,7 +1,7 @@
 class Cuet < Formula
   desc "CLI for managing infrastructure deployment using the cuet framework"
   homepage "https://github.com/medulla-sh/cuet"
-  version "0.11.0"
+  version "0.12.0"
 
   depends_on "cue" => :recommended
   depends_on "opentofu" => :recommended
@@ -9,21 +9,21 @@ class Cuet < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.11.0/cuet-0.11.0-aarch64-apple-darwin.tar.gz"
-      sha256 "3bc78f3b5d7fce724a8212457ab1da49d03376f9cef13200adffa83481bc2f26"
+      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.12.0/cuet-0.12.0-aarch64-apple-darwin.tar.gz"
+      sha256 "b26149104584d43b18e7d129aa154b8326ea9d52bd1191ec818805642d50b8f2"
     else
-      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.11.0/cuet-0.11.0-x86_64-apple-darwin.tar.gz"
-      sha256 "2526bb503ddcf26c435a40f5d89c053bf2a8af1a150d0783b7d06794cfb75c87"
+      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.12.0/cuet-0.12.0-x86_64-apple-darwin.tar.gz"
+      sha256 "34ffeac751af7390a1747b4f570fb1866067f751de6679d659e46c1027bf7fbc"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.11.0/cuet-0.11.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "1975531906e226a0368695233c0f5060d94a6c194f0861d07bd98c56794ba428"
+      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.12.0/cuet-0.12.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "37d312353c6f2c2791ee81ba1017384744bc0631f5a39cbc50f8a51328cfc889"
     else
-      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.11.0/cuet-0.11.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "ddc2dd76f7a19a7ac5c70c70b3de82c20c8a1be3a44c32a733c257463e2a86a8"
+      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.12.0/cuet-0.12.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "9b8510a4b35a853fa509882670a5572dfef8c656f53ff5368cba77f08ff7c7d6"
     end
   end
 
