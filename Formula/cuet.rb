@@ -1,7 +1,7 @@
 class Cuet < Formula
   desc "CLI for managing infrastructure deployment using the cuet framework"
   homepage "https://github.com/medulla-sh/cuet"
-  version "0.12.0"
+  version "0.12.1"
 
   depends_on "cue" => :recommended
   depends_on "opentofu" => :recommended
@@ -9,21 +9,21 @@ class Cuet < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.12.0/cuet-0.12.0-aarch64-apple-darwin.tar.gz"
-      sha256 "b26149104584d43b18e7d129aa154b8326ea9d52bd1191ec818805642d50b8f2"
+      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.12.1/cuet-0.12.1-aarch64-apple-darwin.tar.gz"
+      sha256 "3dd0fc98c42bbf50bb421f7cef4ba7e719ed31f6c0c4a40b335e66971d074e1d"
     else
-      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.12.0/cuet-0.12.0-x86_64-apple-darwin.tar.gz"
-      sha256 "34ffeac751af7390a1747b4f570fb1866067f751de6679d659e46c1027bf7fbc"
+      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.12.1/cuet-0.12.1-x86_64-apple-darwin.tar.gz"
+      sha256 "38a5fbe8096590c1cd0ac2c8efd5f226ad04ea90bb75d5c2ef844636dfada9ec"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.12.0/cuet-0.12.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "37d312353c6f2c2791ee81ba1017384744bc0631f5a39cbc50f8a51328cfc889"
+      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.12.1/cuet-0.12.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "a145da6238a8b0a47b1fd39bf3861c4f4a70a5c80bc1677e2099683b6898c6bf"
     else
-      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.12.0/cuet-0.12.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "9b8510a4b35a853fa509882670a5572dfef8c656f53ff5368cba77f08ff7c7d6"
+      url "https://github.com/medulla-sh/cuet/releases/download/cli%2F0.12.1/cuet-0.12.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "5e3c4ccafe4696cc5e1073ac28111f42a6bdc0d977d22da6fdb8400c5f966535"
     end
   end
 
